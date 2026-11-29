@@ -1,35 +1,20 @@
 # Dinero y economía personal
-*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 26 NOVIEMBRE 2026
+*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 29 NOVIEMBRE 2026
 
-## La métrica de inflación preferida de la Fed aumentó en octubre a medida que se acerca la última reunión de tipos de 2026
-La inflación aumentó ligeramente en octubre, según mostraron el miércoles nuevos datos de la Bureau of Economic Analysis (BEA), mientras se acerca la última reunión de fijación de tipos de la Federal Reserve en dos semanas. El índice de…
+## United Fidelity Bank seized in biggest US bank failure since 2024
+United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.
 
-**Confirmado** · Fuentes: European Central Bank, The Hill · [Leer la fuente](https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html)
+**Confirmado** · Fuentes: Associated Press, NPR, Bloomberg · [Leer la fuente](https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens)
 
-## La administración Trump presenta nuevos aranceles para China, la UE y más, citando prácticas desleales
-La última escalada se produjo mientras la administración se enfrenta a continuos obstáculos legales y a un nuevo escrutinio por parte de un Congreso entrante liderado por los demócratas.
+## Iran rial hits record low near 3 million per dollar as inflation, sanctions bite
+The Iranian government has printed money to plug budget holes, amid economic crisis.
 
-**Probable** · Fuentes: The New York Times, Bloomberg, NBC News · [Leer la fuente](https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html)
+**En desarrollo** · Fuentes: Reuters, Al Jazeera · [Leer la fuente](https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss)
 
-## Las acciones suben mientras los operadores ignoran la última salva de aranceles de EE. UU.
-Los inversores parecieron haber ignorado una nueva serie de aranceles revelada por la Casa Blanca el miércoles, que afecta a más de una docena de importantes socios comerciales.
+## Los 5 mejores deberían mantenerse estables en la encuesta de AP, pero el resto de los 10 mejores cambiará tras las derrotas de Alabama y UCLA
 
-**Probable** · Fuentes: Reuters, Financial Times, Bloomberg · [Leer la fuente](https://www.cnbc.com/2026/11/26/stock-markets-today-.html)
 
-## El Banco de Inglaterra reducirá los requisitos de capital para los prestamistas centrados en el Reino Unido
-Se espera un fuerte aumento a medida que aumentan las presiones de los costos, con expertos que consideran el aumento del tope de los precios de la energía y el impacto potencial de El Niño. La inflación de los precios de los alimentos en…
-
-**Probable** · Fuentes: Reuters, The Guardian · [Leer la fuente](https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england)
-
-## El banco central de Corea del Sur aumenta la tasa de interés clave para combatir la inflación
-Se espera ampliamente que la Reserva Federal aumente las tasas de interés el próximo mes.
-
-**Confirmado** · Fuentes: Associated Press, Reuters, Financial Times · [Leer la fuente](https://www.nytimes.com/2026/11/25/business/economy/inflation-pce-interest-rates.html)
-
-## China y otros socios comerciales de EE. UU. responden a los nuevos planes arancelarios de Trump
-La administración sugiere un impuesto adicional del 20% a las importaciones chinas, lo que elevaría el total a aproximadamente el 40%. Política de EE. UU. en vivo: últimas actualizaciones. Donald Trump propone nuevos aranceles a 14 socios…
-
-**Probable** · Fuentes: Associated Press, Bloomberg, The Guardian · [Leer la fuente](https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe)
+**En desarrollo** · Fuentes: Associated Press, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2dESEhSYlZUNGhyejVSOEN0a1IyRVpjaFFHMkdkWjlfamlvcklXMVJxbVVJSG9mWFkxb29CQ2tZcWZjX3IwNUl2N1lUS0hRT3RZaUQtTHhyZVBoUXBIeURON3RaVFpraFU0NEt4ZlBHNXc5ZC1SbERudG1vUWFmZnNwQk8yRHN2SnExVTFTYw?oc=5)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
