@@ -1,17 +1,28 @@
-Morning Brief · Dinero y economía personal · 29 NOVIEMBRE 2026
+Morning Brief · Dinero y economía personal · 30 NOVIEMBRE 2026
 
-1. United Fidelity Bank seized in biggest US bank failure since 2024
-   United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.
-   [Confirmado] Fuentes: Associated Press, NPR, Bloomberg
-   https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens
+1. Los votantes acordaron pagar más impuestos para financiar el cuidado infantil. ¿Pueden los líderes electos cumplir también?
+   Millones de personas recibirán su código fiscal de forma digital en lugar de por correo a partir de febrero.
+   [Probable] Fuentes: Associated Press, BBC News, CNN
+   https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss
 
-2. Iran rial hits record low near 3 million per dollar as inflation, sanctions bite
-   The Iranian government has printed money to plug budget holes, amid economic crisis.
-   [En desarrollo] Fuentes: Reuters, Al Jazeera
-   https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss
+2. La rupia india espera la decisión de tipos del RBI mientras los precios del petróleo y los flujos extranjeros siguen siendo el foco
+   [En desarrollo] Fuentes: Reuters, Bloomberg
 
-3. Los 5 mejores deberían mantenerse estables en la encuesta de AP, pero el resto de los 10 mejores cambiará tras las derrotas de Alabama y UCLA
-   [En desarrollo] Fuentes: Associated Press, Bloomberg
+3. El crecimiento del PIB de la India supera las previsiones mientras los consumidores siguen gastando
+   [En desarrollo] Fuentes: Reuters, Bloomberg
+
+4. El jefe del BOJ señala una alta probabilidad de una subida de tipos en diciembre
+   [En desarrollo] Fuentes: Reuters, Bloomberg
+
+5. El sistema financiero de Australia enfrenta riesgos crecientes por la IA, dice banquero central
+   La medida sigue a días de interrupción en los pagos digitales a través de bancos y plataformas de pago.
+   [Probable] Fuentes: Reuters, BBC News
+   https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss
+
+6. ¿Inflación en juguetes? Los compradores navideños de EE. UU. enfrentan aumentos de precios poco comunes en artículos de juego
+   Muchos compradores están desafiando los altos precios en esta temporada navideña comprando en tiendas de segunda mano. Emily Feng de NPR visita la tienda de segunda mano de Fia Thomas en Washington, D.C. con la reportera del Post, Maggie…
+   [Probable] Fuentes: Reuters, NPR, CNN
+   https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year
 
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
 Edición completa: https://valentincatena0-droid.github.io/morning-brief-ai/#/niche/finanzas

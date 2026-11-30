@@ -1,35 +1,35 @@
 # Salud y seguridad de la familia
-*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 29 NOVIEMBRE 2026
+*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 30 NOVIEMBRE 2026
 
-## Los Angeles Lakers
-Las ventanas del Aeropuerto Internacional de Los Ángeles (LAX) se rompieron, mientras que algunas tiendas y residentes han reportado daños.
+## Un potente terremoto de magnitud 6.8 sacude el sur de México, sin daños inmediatos reportados
+El USGS registró un terremoto de magnitud 7.4, a 295 km al ESE de Attu Station, Alaska. Se asoció una alerta de tsunami con este evento.
 
-**Confirmado** · Fuentes: Associated Press, BBC News, The New York Times · [Leer la fuente](https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss)
+**Confirmado** · Fuentes: USGS (earthquakes), Associated Press, Reuters · [Leer la fuente](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5)
 
-## Whatever Works Recalls Microwave Grills Due to Risk of Serious Injury or Death from Fire Hazard
-Consumers should stop using the recalled grills immediately and contact Whatever Works for a full refund. Consumers will be asked to write in permanent marker “Recalled” on the grill and send a photo of the marked grill to…
+## Former Philippines President Duterte pleads not guilty to crimes against humanity at ICC
+Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.
+
+**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss)
+
+## Whatever Works retira parrillas de microondas debido al riesgo de lesiones graves o muerte por peligro de incendio
+Los consumidores deben dejar de usar las parrillas retiradas inmediatamente y contactar a Whatever Works para obtener un reembolso completo. Se les pedirá a los consumidores que escriban con marcador permanente “Recalled” en la parrilla y…
 
 **Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Whatever-Works-Recalls-Microwave-Grills-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard)
 
-## El expresidente filipino Duterte se enfrenta a un juicio en la CPI por los asesinatos de la guerra contra las drogas mientras las familias buscan justicia
-Ofrece a miles de víctimas de la campaña antidrogas de Rodrigo Duterte la rendición de cuentas negada desde que comenzaron los asesinatos.
+## Zenara retira del mercado los detectores de monóxido de carbono (CO) y gas natural 4 en 1 Steadfast Haven debido al riesgo de lesiones graves o muerte por no alertar a los consumidores sobre niveles peligrosos de gas y CO
+Los detectores pueden no alertar a los consumidores sobre la presencia de niveles peligrosos de CO, lo que representa un riesgo de lesiones graves o muerte.
 
-**Probable** · Fuentes: Associated Press, BBC News, The Guardian · [Leer la fuente](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO)
 
-## Somali American Uber driver attacked near Minneapolis has died
-Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov.
+## Análisis de sangre para detectar cáncer en pacientes con enfermedades desconcertantes
+El análisis de sangre de ctDNA busca material genético revelador que puede sugerir dónde comenzó el cáncer.
 
-**Probable** · Fuentes: Associated Press, Reuters, The New York Times · [Leer la fuente](https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html)
+**Probable** · Fuentes: BBC News, Financial Times, The Guardian · [Leer la fuente](https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss)
 
-## Xentrawave Recalls Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; One Death Reported
-The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of…
+## YALE-Direct retira del mercado los vehículos todoterreno (ATV) juveniles YATORP debido al riesgo de lesiones graves o muerte por peligro de choque; violan la norma obligatoria para vehículos ATV
+Los vehículos ATV juveniles retirados del mercado violan la norma federal obligatoria de seguridad para vehículos ATV, lo que representa un riesgo de lesiones graves o muerte. Los vehículos ATV juveniles no cumplen con los requisitos de…
 
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Xentrawave-Recalls-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-One-Death-Reported)
-
-## CHE-US retira del mercado juguetes de robots magnéticos debido al riesgo de lesiones graves o muerte por ingestión de imanes; violan la norma obligatoria para juguetes
-Las figuras magnéticas retiradas del mercado violan la norma obligatoria para juguetes porque, al separarse, los brazos y las piernas de las figuras liberan imanes de alta potencia que representan un peligro de ingestión para los niños.…
-
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys)
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/YALE-Direct-Recalls-YATORP-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
