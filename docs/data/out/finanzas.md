@@ -1,35 +1,35 @@
 # Dinero y economía personal
-*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 30 NOVIEMBRE 2026
+*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 4 DICIEMBRE 2026
 
-## Los votantes acordaron pagar más impuestos para financiar el cuidado infantil. ¿Pueden los líderes electos cumplir también?
-Millones de personas recibirán su código fiscal de forma digital en lugar de por correo a partir de febrero.
+## Trump says Federal Reserve chair Warsh reached out to praise economic growth
+Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.
 
-**Probable** · Fuentes: Associated Press, BBC News, CNN · [Leer la fuente](https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss)
+**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss)
 
-## La rupia india espera la decisión de tipos del RBI mientras los precios del petróleo y los flujos extranjeros siguen siendo el foco
+## EE. UU. perdió inesperadamente 6,000 empleos en noviembre, un marcado contraste con las predicciones de los economistas
+El Departamento de Trabajo también revisó a la baja las cifras de empleo de los últimos dos meses con un total de 78,000 empleos menos de lo informado anteriormente. EE. UU. perdió 6,000 empleos en la economía en noviembre, aunque la tasa…
+
+**Confirmado** · Fuentes: The Guardian, The Washington Post, CBS News · [Leer la fuente](https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november)
+
+## La OCDE mejora las perspectivas de crecimiento del Reino Unido, pero advierte que los riesgos de inflación persisten
+La organización de investigación afirma que los mayores costes energéticos y la volatilidad climática podrían socavar el crecimiento el próximo año.
+
+**Confirmado** · Fuentes: BBC News, Financial Times, The New York Times · [Leer la fuente](https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss)
+
+## Es oficial: ahora evite los intereses de tarjetas de crédito hasta 2024
+Un tope a las tasas de interés podría parecer un oasis en el desierto, pero en realidad es solo un espejismo que disfraza un vasto terreno baldío.
+
+**En desarrollo** · Fuentes: CNN, The Hill · [Leer la fuente](https://www.fool.com/the-ascent/credit-cards/landing/citi-simplicity-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-citisimp2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn)
+
+## India sorprende con un aumento considerable y mantiene una postura agresiva ante el crecimiento de los riesgos inflacionarios
 
 
-**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHhBeFdkSUpDWGRiQkdxLU5CNnQzSzFwRnh1R09aTng2b25GeVJkVzJ0U2tyZ0tfRERwS0FhbndTRV9ZWTFjbVNnN1hUN2M3VmJrVDZJbmZLNUpuRm5fQmtzLWFXX2VsSjFQLXVnSzJWU08ySjQ3Q1lSeVd4NUFxYTZnZk9LTDMyLXZBZlBxWjRjSWstdWxFQzlZWVRyWFJNRGRYMUxxOFY4VTB3b0ZFdmVHeXlYb1V2?oc=5)
+**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5)
 
-## El crecimiento del PIB de la India supera las previsiones mientras los consumidores siguen gastando
+## SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud
+The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial…
 
-
-**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5)
-
-## El jefe del BOJ señala una alta probabilidad de una subida de tipos en diciembre
-
-
-**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5)
-
-## El sistema financiero de Australia enfrenta riesgos crecientes por la IA, dice banquero central
-La medida sigue a días de interrupción en los pagos digitales a través de bancos y plataformas de pago.
-
-**Probable** · Fuentes: Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss)
-
-## ¿Inflación en juguetes? Los compradores navideños de EE. UU. enfrentan aumentos de precios poco comunes en artículos de juego
-Muchos compradores están desafiando los altos precios en esta temporada navideña comprando en tiendas de segunda mano. Emily Feng de NPR visita la tienda de segunda mano de Fia Thomas en Washington, D.C. con la reportera del Post, Maggie…
-
-**Probable** · Fuentes: Reuters, NPR, CNN · [Leer la fuente](https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year)
+**En desarrollo** · Fuentes: U.S. SEC · [Leer la fuente](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.

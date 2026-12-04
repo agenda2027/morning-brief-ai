@@ -1,28 +1,32 @@
-Morning Brief · Dinero y economía personal · 30 NOVIEMBRE 2026
+Morning Brief · Dinero y economía personal · 4 DICIEMBRE 2026
 
-1. Los votantes acordaron pagar más impuestos para financiar el cuidado infantil. ¿Pueden los líderes electos cumplir también?
-   Millones de personas recibirán su código fiscal de forma digital en lugar de por correo a partir de febrero.
-   [Probable] Fuentes: Associated Press, BBC News, CNN
-   https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss
+1. Trump says Federal Reserve chair Warsh reached out to praise economic growth
+   Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.
+   [Confirmado] Fuentes: Associated Press, Reuters, BBC News
+   https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss
 
-2. La rupia india espera la decisión de tipos del RBI mientras los precios del petróleo y los flujos extranjeros siguen siendo el foco
+2. EE. UU. perdió inesperadamente 6,000 empleos en noviembre, un marcado contraste con las predicciones de los economistas
+   El Departamento de Trabajo también revisó a la baja las cifras de empleo de los últimos dos meses con un total de 78,000 empleos menos de lo informado anteriormente. EE. UU. perdió 6,000 empleos en la economía en noviembre, aunque la tasa…
+   [Confirmado] Fuentes: The Guardian, The Washington Post, CBS News
+   https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november
+
+3. La OCDE mejora las perspectivas de crecimiento del Reino Unido, pero advierte que los riesgos de inflación persisten
+   La organización de investigación afirma que los mayores costes energéticos y la volatilidad climática podrían socavar el crecimiento el próximo año.
+   [Confirmado] Fuentes: BBC News, Financial Times, The New York Times
+   https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss
+
+4. Es oficial: ahora evite los intereses de tarjetas de crédito hasta 2024
+   Un tope a las tasas de interés podría parecer un oasis en el desierto, pero en realidad es solo un espejismo que disfraza un vasto terreno baldío.
+   [En desarrollo] Fuentes: CNN, The Hill
+   https://www.fool.com/the-ascent/credit-cards/landing/citi-simplicity-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-citisimp2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn
+
+5. India sorprende con un aumento considerable y mantiene una postura agresiva ante el crecimiento de los riesgos inflacionarios
    [En desarrollo] Fuentes: Reuters, Bloomberg
 
-3. El crecimiento del PIB de la India supera las previsiones mientras los consumidores siguen gastando
-   [En desarrollo] Fuentes: Reuters, Bloomberg
-
-4. El jefe del BOJ señala una alta probabilidad de una subida de tipos en diciembre
-   [En desarrollo] Fuentes: Reuters, Bloomberg
-
-5. El sistema financiero de Australia enfrenta riesgos crecientes por la IA, dice banquero central
-   La medida sigue a días de interrupción en los pagos digitales a través de bancos y plataformas de pago.
-   [Probable] Fuentes: Reuters, BBC News
-   https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss
-
-6. ¿Inflación en juguetes? Los compradores navideños de EE. UU. enfrentan aumentos de precios poco comunes en artículos de juego
-   Muchos compradores están desafiando los altos precios en esta temporada navideña comprando en tiendas de segunda mano. Emily Feng de NPR visita la tienda de segunda mano de Fia Thomas en Washington, D.C. con la reportera del Post, Maggie…
-   [Probable] Fuentes: Reuters, NPR, CNN
-   https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year
+6. SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud
+   The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial…
+   [En desarrollo] Fuentes: U.S. SEC
+   https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud
 
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
 Edición completa: https://valentincatena0-droid.github.io/morning-brief-ai/#/niche/finanzas
