@@ -1,35 +1,35 @@
 # Dinero y economía personal
-*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 4 DICIEMBRE 2026
+*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 5 DICIEMBRE 2026
 
-## Trump says Federal Reserve chair Warsh reached out to praise economic growth
-Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.
+## EE. UU. pierde 6,000 empleos pero el desempleo cae a medida que las jubilaciones y la represión de la inmigración remodelan el mercado laboral
+Desde anuncios de trabajo hasta cartas de presentación y entrevistas con avatares sin rostro, la inteligencia artificial está reescribiendo el mundo de la búsqueda de empleo. “Abre puertas diferentes. Puede que encuentres allí a un ‘tú’…
 
-**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss)
+**Confirmado** · Fuentes: Associated Press, Financial Times, Bloomberg · [Leer la fuente](https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia)
 
-## EE. UU. perdió inesperadamente 6,000 empleos en noviembre, un marcado contraste con las predicciones de los economistas
-El Departamento de Trabajo también revisó a la baja las cifras de empleo de los últimos dos meses con un total de 78,000 empleos menos de lo informado anteriormente. EE. UU. perdió 6,000 empleos en la economía en noviembre, aunque la tasa…
+## La Reserva Federal actualiza su política de tipos de interés en medio de informes sobre inflación y ventas de viviendas esta semana
+La organización de investigación dice que los mayores costes energéticos y la volatilidad climática podrían socavar el crecimiento el próximo año.
 
-**Confirmado** · Fuentes: The Guardian, The Washington Post, CBS News · [Leer la fuente](https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november)
+**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss)
 
-## La OCDE mejora las perspectivas de crecimiento del Reino Unido, pero advierte que los riesgos de inflación persisten
-La organización de investigación afirma que los mayores costes energéticos y la volatilidad climática podrían socavar el crecimiento el próximo año.
+## El zoológico de Nashville celebra después de que la junta de zonificación denegara la solicitud para un centro de datos cercano
+Durante la audiencia del jueves, los representantes del zoológico de Nashville argumentaron que DC Blox no tiene un permiso emitido ni derechos adquiridos que permitan que el proyecto avance bajo la clasificación de zonificación anterior.
 
-**Confirmado** · Fuentes: BBC News, Financial Times, The New York Times · [Leer la fuente](https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss)
+**En desarrollo** · Fuentes: Federal Reserve, The Hill · [Leer la fuente](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
 
-## Es oficial: ahora evite los intereses de tarjetas de crédito hasta 2024
-Un tope a las tasas de interés podría parecer un oasis en el desierto, pero en realidad es solo un espejismo que disfraza un vasto terreno baldío.
+## El World Economic Forum ofrece a Lagarde su puesto principal después de que deje el European Central Bank el próximo año
+El World Economic Forum dijo que a la Sra. Lagarde, la que pronto será expresidenta del European Central Bank, se le ha ofrecido el puesto principal, y probablemente comenzará en marzo.
 
-**En desarrollo** · Fuentes: CNN, The Hill · [Leer la fuente](https://www.fool.com/the-ascent/credit-cards/landing/citi-simplicity-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-citisimp2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn)
+**Probable** · Fuentes: Associated Press, Reuters, Financial Times · [Leer la fuente](https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html)
 
-## India sorprende con un aumento considerable y mantiene una postura agresiva ante el crecimiento de los riesgos inflacionarios
+## Multimillonario kazajo acusado de fraude de $4 mil millones por la SEC
+La Comisión de Bolsa y Valores anunció hoy cargos por fraude contra Freedom Holding Corp., una empresa pública estadounidense, y su CEO Timur Turlov por engañar a los inversores sobre el negocio de corretaje en el extranjero y la…
 
+**En desarrollo** · Fuentes: U.S. SEC, Financial Times, Bloomberg · [Leer la fuente](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
 
-**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5)
+## Los futuros caen por preocupaciones sobre los ingresos de OpenAI y el inminente informe de empleo de EE. UU.
+Las acciones de chips y neocloud en números rojos a medida que la tecnología vuelve a estar bajo presión.
 
-## SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud
-The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial…
-
-**En desarrollo** · Fuentes: U.S. SEC · [Leer la fuente](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
+**En desarrollo** · Fuentes: Bloomberg, CNBC · [Leer la fuente](https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
