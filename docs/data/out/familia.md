@@ -1,35 +1,35 @@
 # Salud y seguridad de la familia
-*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 5 DICIEMBRE 2026
+*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 16 DICIEMBRE 2026
 
-## La Corte Suprema no detendrá la ejecución por fusilamiento de Nidal Hasan, quien mató a 13 personas en Fort Hood
-Hasan y su equipo legal habían presentado una solicitud de emergencia para detener la ejecución tarde el miércoles por la noche.
+## La FDA acaba de aprobar un análisis de sangre que puede detectar cáncer en personas sanas. ¿Debería hacerse uno?
+La cuerda de soporte de los estribos de escalada retirados del mercado puede separarse o romperse durante su uso, lo que supone un riesgo de lesiones graves o muerte por peligro de caída.
 
-**Confirmado** · Fuentes: Associated Press, Financial Times, NPR · [Leer la fuente](https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus)
+**Confirmado** · Fuentes: U.S. Consumer Product Safety Commission, Associated Press, The New York Times · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard)
 
-## El testimonio de "no recuerdo" de Huang ofrece cobertura legal pero enfurece al Congreso
-Las transcripciones recién publicadas muestran que el jefe de Nvidia dijo "I don't recall" 138 veces y "I do not know" 122 veces durante casi 12 horas de testimonio.
+## Milicianos disparan contra vehículos en una carretera costera en el suroeste de Pakistán, matando a 10 civiles
+El sistema de frenado puede activarse inesperadamente cuando el vehículo está en el aire, lo que provoca que el operador experimente un bloqueo repentino de los frenos al aterrizar, lo que supone un riesgo de lesiones graves o muerte por…
 
-**Confirmado** · Fuentes: Reuters, BBC News, Financial Times · [Leer la fuente](https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss)
-
-## Un terremoto de magnitud 6.4 sacude la región de Fiji
-El USGS registró un terremoto de magnitud 6.4 en la región de Fiji.
-
-**Probable** · Fuentes: USGS (earthquakes) · [Leer la fuente](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm)
+**Confirmado** · Fuentes: U.S. Consumer Product Safety Commission, Associated Press, Reuters · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Vanderhall-Recalls-Brawley-GTS-Electric-Recreational-Off-Highway-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard)
 
 ## Xentrawave retira barandillas de cama portátiles para adultos debido al riesgo de lesiones graves o muerte por atrapamiento y asfixia; violan la norma obligatoria para barandillas de cama portátiles para adultos; se ha reportado una muerte
 Las barandillas de cama retiradas violan la norma obligatoria para barandillas de cama portátiles para adultos porque los usuarios pueden quedar atrapados dentro de la barandilla o entre la barandilla y el costado del colchón, lo que…
 
 **Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Xentrawave-Recalls-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-One-Death-Reported)
 
-## Las juntas de salud reintroducen el uso obligatorio de mascarillas a medida que aumentan los casos de gripe
-Las medidas se producen después de que las cifras de gripe aumentaran casi un 40% en la última semana de noviembre, según los últimos datos de Public Health Scotland.
+## Zenara retira del mercado los detectores de monóxido de carbono (CO) y gas natural 4 en 1 Steadfast Haven debido al riesgo de lesiones graves o muerte por no alertar a los consumidores sobre niveles peligrosos de gas y CO
+Los detectores pueden no alertar a los consumidores sobre la presencia de niveles peligrosos de CO, lo que representa un riesgo de lesiones graves o muerte.
 
-**Confirmado** · Fuentes: UN News, BBC News · [Leer la fuente](https://news.un.org/feed/view/en/story/2026/12/1168932)
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO)
 
-## Trump elige al embajador ante la ONU Mike Waltz, quien añadió a un periodista a un chat de Signal, como secretario de prensa
-Waltz se desempeñó anteriormente como Asesor de Seguridad Nacional, pero dejó el cargo después de que añadió por error a un periodista a un chat confidencial de Signal.
+## Hultafors Group North America retira del mercado portafolios con luz, localizadores de ángulos, calibradores y calculadoras debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan la norma obligatoria para productos de consumo con baterías de botón
+Las diversas herramientas comerciales violan la norma de seguridad obligatoria para productos de consumo con baterías de botón y de moneda porque los niños pueden acceder fácilmente a las baterías de botón, lo que representa un peligro de…
 
-**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss)
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries)
+
+## Lavadoras a presión QIOMALA retiradas del mercado debido a un riesgo grave de lesiones o muerte por peligros de descarga y electrocución
+Las lavadoras a presión retiradas del mercado carecen de un cable de alimentación de longitud adecuada, lo que puede fomentar el uso de un cable de extensión, lo que representa un riesgo grave de lesiones o muerte por peligros de descarga…
+
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/QIOMALA-Pressure-Washers-Recalled-Due-to-Serious-Risk-of-Injury-or-Death-from-Shock-and-Electrocution-Hazards)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
