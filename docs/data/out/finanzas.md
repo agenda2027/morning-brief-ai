@@ -1,35 +1,35 @@
 # Dinero y economía personal
-*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 16 DICIEMBRE 2026
+*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 17 DICIEMBRE 2026
 
-## Goldman Sachs cambia su pronóstico de subida de tipos de la Fed a enero tras las declaraciones de Williams
-Crece la indignación por el uso de redes de cámaras por parte de la policía para rastrear los movimientos de las personas, incluso cuando no se ha cometido ningún delito.
+## Bank of England wrong-foots investors by holding rates but could move in February
+The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.
 
-**Confirmado** · Fuentes: Reuters, Bloomberg, The Washington Post · [Leer la fuente](https://www.washingtonpost.com/nation/2026/12/14/first-flock-drew-ire-now-cities-are-rethinking-all-license-plate-readers/)
+**Probable** · Fuentes: Reuters, BBC News, Bloomberg · [Leer la fuente](https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss)
 
-## La tasa de inflación del Reino Unido se mantiene estable mientras que el combustible más barato compensa los mayores costes de los alimentos
-Los precios más bajos del diésel y la gasolina han ayudado a compensar la mayor inflación en alimentos y ropa, dijo la Office for National Statistics.
-
-**Probable** · Fuentes: BBC News, Financial Times, CBS News · [Leer la fuente](https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss)
-
-## La inflación en el Reino Unido se mantiene en el 3,6% antes de la esperada subida de tipos del BoE
-Es probable que los aumentos salariales en 2027 sean similares a los aumentos por méritos de este año, según una encuesta reciente sobre los planes de compensación de los empleadores.
-
-**En desarrollo** · Fuentes: Reuters, CBS News · [Leer la fuente](https://www.cbsnews.com/news/2027-pay-raises-mercer-survey-compensation-budgets/)
-
-## MacKenzie Scott dona $1 mil millones a Feeding America, su mayor donación revelada públicamente
-La donación de la filántropa es la mayor recibida jamás por la organización de ayuda contra el hambre y rescate de alimentos, que está experimentando una creciente demanda de asistencia alimentaria.
-
-**Confirmado** · Fuentes: Associated Press, The New York Times, Bloomberg · [Leer la fuente](https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html)
-
-## La inflación mensual de Argentina alcanza el nivel más bajo de la era Milei
-Milei de Argentina rechaza la regulación de la IA en el G20 y respalda la postura de Trump
-
-**En desarrollo** · Fuentes: Bloomberg, Al Jazeera · [Leer la fuente](https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss)
-
-## El oro cae ante un dólar firme mientras la inflación persistente mantiene el foco en las tasas de interés
+## La Junta de la Reserva Federal emite una medida de ejecución contra un ex empleado de Heritage State Bank
 
 
-**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5)
+**Probable** · Fuentes: Federal Reserve · [Leer la fuente](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm)
+
+## Alto funcionario de la Reserva Federal advierte sobre la amenaza a la estabilidad financiera por el auge de la IA
+El responsable de la política señaló que hay señales crecientes de que, si bien los aumentos de precios derivados de la energía y los aranceles están comenzando a disminuir
+
+**En desarrollo** · Fuentes: Financial Times, CNBC · [Leer la fuente](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html)
+
+## El BCE sube los tipos de interés un cuarto de punto hasta el 2,75%
+El Banco Central Europeo subió su tipo de interés de referencia un cuarto de punto porcentual el jueves
+
+**En desarrollo** · Fuentes: Financial Times, ABC News · [Leer la fuente](https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251)
+
+## El BCE vuelve a subir los tipos de interés bajo una "nube de incertidumbre"
+
+
+**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5)
+
+## Detalles sobre los planes del Pentágono para enviar tropas a la Bahía de Guantánamo
+Ed Markey (Mass.) envió cartas a los directores ejecutivos de 11 corporaciones el martes, en las cuales solicitó detalles sobre sus planes para reembolsos de aranceles. En cartas a los directores ejecutivos de Amazon, Apple, Ford, Nike,…
+
+**En desarrollo** · Fuentes: CBS News, The Hill · [Leer la fuente](https://www.cbsnews.com/video/details-pentagons-plans-send-troops-guantanamo-bay/)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
