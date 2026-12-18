@@ -1,35 +1,35 @@
 # Salud y seguridad de la familia
-*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 17 DICIEMBRE 2026
+*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 18 DICIEMBRE 2026
 
-## Xentrawave retira barandillas de cama portátiles para adultos debido al riesgo de lesiones graves o muerte por atrapamiento y asfixia; violan la norma obligatoria para barandillas de cama portátiles para adultos; se ha reportado una muerte
-Las barandillas de cama retiradas violan la norma obligatoria para barandillas de cama portátiles para adultos porque los usuarios pueden quedar atrapados dentro de la barandilla o entre la barandilla y el costado del colchón, lo que…
+## Un sismo de magnitud 7.2 sacude el este de Hokkaido, dice la agencia meteorológica de Japón
+El USGS registró un terremoto de magnitud 7.1 al este de Hokkaido, Japón. Se asoció una alerta de tsunami con este evento.
 
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Xentrawave-Recalls-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-One-Death-Reported)
+**Confirmado** · Fuentes: USGS (earthquakes), Associated Press, Reuters · [Leer la fuente](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727)
 
-## Los niños que migran solos tienen derecho a protección. EE. UU. deportó a 30,000 en 2026
-Más de 30,000 personas han huido de la violencia de las pandillas y las fuerzas de seguridad en el área de Puerto Príncipe desde el 30 de noviembre, según cifras preliminares de la ONU, mientras que miles más permanecen varadas en la…
+## Las travesuras navideñas de Blackstone ocultan una apuesta seria en los deportes
+La batería de iones de litio de los bancos de energía puede sobrecalentarse e incendiarse, lo que representa un riesgo de lesiones graves o muerte por peligro de incendio o quemaduras.
 
-**Confirmado** · Fuentes: UN News, NPR · [Leer la fuente](https://news.un.org/feed/view/en/story/2026/12/1169018)
+**Confirmado** · Fuentes: U.S. Consumer Product Safety Commission, Bloomberg · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards)
 
-## Zenara retira del mercado los detectores de monóxido de carbono (CO) y gas natural 4 en 1 Steadfast Haven debido al riesgo de lesiones graves o muerte por no alertar a los consumidores sobre niveles peligrosos de gas y CO
-Los detectores pueden fallar al alertar a los consumidores sobre la presencia de niveles peligrosos de CO, lo que representa un riesgo de lesiones graves o muerte.
+## There For You retira del mercado pancartas de fiesta luminosas debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan la norma obligatoria para productos de consumo con baterías de tipo moneda
+Las pancartas violan la norma de seguridad obligatoria para productos de consumo con baterías de botón y de tipo moneda porque los niños pueden acceder fácilmente a las baterías de litio de tipo moneda de las tiras de luces LED, lo que…
 
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO)
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries)
 
-## Fragmentos de aluminio en barras de pan provocan una retirada en 12 estados
-Flowers Foods, propietaria de marcas como Dave’s Killer Bread, Great Value y Nature’s Own, emitió retiradas que cubren 36 de sus productos después de que se encontraran trozos de aluminio en algunas barras.
+## Vanderhall amplía el retiro del mercado de los vehículos recreativos todoterreno (ROV) eléctricos Brawley GTS debido al riesgo de lesiones graves o muerte por peligro de lesiones y choques
+El eje de dirección de los vehículos retirados puede aflojarse o desconectarse, lo que provoca la pérdida del control de la dirección y supone un riesgo de lesiones graves o muerte por peligro de lesiones o choques.
 
-**Probable** · Fuentes: Associated Press, The New York Times, The Washington Post · [Leer la fuente](https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html)
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Vanderhall-Expands-Recall-of-Brawley-GTS-Electric-Recreational-Off-road-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Injury-and-Crash-Hazard)
 
-## Hultafors Group North America retira del mercado portafolios con luz, localizadores de ángulos, calibradores y calculadoras debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan la norma obligatoria para productos de consumo con baterías de botón
-Las diversas herramientas comerciales violan la norma de seguridad obligatoria para productos de consumo con baterías de botón y de moneda porque los niños pueden acceder fácilmente a las baterías de botón, lo que representa un peligro de…
+## D.C. presenta una demanda para bloquear las aprobaciones de último minuto de los proyectos de Trump
+En una demanda presentada el jueves, la ciudad intentó impedir que una junta de planificación federal apresurara las votaciones para autorizar tres proyectos.
 
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries)
+**Probable** · Fuentes: The New York Times, The Washington Post, CBS News · [Leer la fuente](https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html)
 
-## Coleman retira hornillos de camping debido al riesgo de lesiones graves o muerte por peligro de incendio y quemaduras
-El conjunto de la válvula dentro del depósito de combustible de los hornillos retirados puede fallar y permitir un exceso de combustible alrededor de los quemadores, lo que supone un riesgo de lesiones graves o muerte por peligro de…
+## La temporada de huracanes del Atlántico va desde el 1 de junio hasta el 30 de noviembre.
 
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards)
+
+**Probable** · Fuentes: NOAA National Hurricane Center · [Leer la fuente](https://www.nhc.noaa.gov/)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.

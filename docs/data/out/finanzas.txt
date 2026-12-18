@@ -1,31 +1,30 @@
-Morning Brief · Dinero y economía personal · 17 DICIEMBRE 2026
+Morning Brief · Dinero y economía personal · 18 DICIEMBRE 2026
 
-1. Bank of England wrong-foots investors by holding rates but could move in February
-   The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.
-   [Probable] Fuentes: Reuters, BBC News, Bloomberg
+1. Comentarios del gobernador del Banco de Japón, Ueda, en la conferencia de prensa
+   [Confirmado] Fuentes: Federal Reserve, Reuters
+   https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
+
+2. Decisiones adoptadas por el Consejo de Gobierno del BCE (además de las decisiones sobre los tipos de interés)
+   [Probable] Fuentes: European Central Bank
+   https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html
+
+3. Williams de la Fed dice que las tasas probablemente tengan que subir más
+   Williams dijo a CNBC en una entrevista en vivo que la IA está creando demanda en la economía que está elevando los precios.
+   [En desarrollo] Fuentes: Bloomberg, CNBC
+   https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html
+
+4. En una decisión sorpresa, el Bank of England opta por mantener los tipos de interés sin cambios
+   La decisión de mantenerlos fue una sorpresa, ya que muchos analistas habían predicho una subida de tipos para intentar frenar el aumento de los precios.
+   [Probable] Fuentes: Associated Press, Reuters, BBC News
    https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss
 
-2. La Junta de la Reserva Federal emite una medida de ejecución contra un ex empleado de Heritage State Bank
-   [Probable] Fuentes: Federal Reserve
-   https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
+5. El BOJ eleva los tipos de interés a un máximo de 31 años
+   [Probable] Fuentes: Reuters, Financial Times, Bloomberg
 
-3. Alto funcionario de la Reserva Federal advierte sobre la amenaza a la estabilidad financiera por el auge de la IA
-   El responsable de la política señaló que hay señales crecientes de que, si bien los aumentos de precios derivados de la energía y los aranceles están comenzando a disminuir
-   [En desarrollo] Fuentes: Financial Times, CNBC
-   https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
-
-4. El BCE sube los tipos de interés un cuarto de punto hasta el 2,75%
-   El Banco Central Europeo subió su tipo de interés de referencia un cuarto de punto porcentual el jueves
-   [En desarrollo] Fuentes: Financial Times, ABC News
-   https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251
-
-5. El BCE vuelve a subir los tipos de interés bajo una "nube de incertidumbre"
-   [En desarrollo] Fuentes: Reuters, Bloomberg
-
-6. Detalles sobre los planes del Pentágono para enviar tropas a la Bahía de Guantánamo
-   Ed Markey (Mass.) envió cartas a los directores ejecutivos de 11 corporaciones el martes, en las cuales solicitó detalles sobre sus planes para reembolsos de aranceles. En cartas a los directores ejecutivos de Amazon, Apple, Ford, Nike,…
-   [En desarrollo] Fuentes: CBS News, The Hill
-   https://www.cbsnews.com/video/details-pentagons-plans-send-troops-guantanamo-bay/
+6. El sentimiento del consumidor en EE. UU. sube a un máximo de 10 meses y supera las previsiones
+   El sentimiento del consumidor aumentó de noviembre a diciembre, marcando el segundo incremento mensual consecutivo, según mostraron el viernes los datos de la University of Michigan. El sentimiento del consumidor subió de 51.5 el mes…
+   [En desarrollo] Fuentes: Bloomberg, The Hill
+   https://thehill.com/business/6290752-university-michigan-consumer-sentiment-rises/
 
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
 Edición completa: https://valentincatena0-droid.github.io/morning-brief-ai/#/niche/finanzas
