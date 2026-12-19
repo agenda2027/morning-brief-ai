@@ -1,35 +1,35 @@
 # Dinero y economía personal
-*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 18 DICIEMBRE 2026
+*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 19 DICIEMBRE 2026
 
-## Comentarios del gobernador del Banco de Japón, Ueda, en la conferencia de prensa
+## El tira y afloja entre la IA y los tipos de interés en su 401(k)
+Los alcistas de Wall Street confían en que la IA impulse el mercado bursátil al alza en 2027. Pero el aumento de los tipos de interés —y las preocupaciones de los inversores sobre la IA— podrían descarrilar un repunte.
 
+**Confirmado** · Fuentes: European Central Bank, The New York Times, Bloomberg · [Leer la fuente](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html)
 
-**Confirmado** · Fuentes: Federal Reserve, Reuters · [Leer la fuente](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)
+## Soldado estadounidense condenado por fraude electrónico en un caso relacionado con apuestas en Polymarket sobre la destitución de Maduro en Venezuela
+Gannon Ken Van Dyke fue absuelto de otros cuatro cargos, incluido el uso ilegal de información confidencial para apostar por la captura del líder venezolano.
 
-## Decisiones adoptadas por el Consejo de Gobierno del BCE (además de las decisiones sobre los tipos de interés)
+**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss)
 
-
-**Probable** · Fuentes: European Central Bank · [Leer la fuente](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html)
-
-## Williams de la Fed dice que las tasas probablemente tengan que subir más
-Williams dijo a CNBC en una entrevista en vivo que la IA está creando demanda en la economía que está elevando los precios.
-
-**En desarrollo** · Fuentes: Bloomberg, CNBC · [Leer la fuente](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)
-
-## En una decisión sorpresa, el Bank of England opta por mantener los tipos de interés sin cambios
-La decisión de mantenerlos fue una sorpresa, ya que muchos analistas habían predicho una subida de tipos para intentar frenar el aumento de los precios.
-
-**Probable** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss)
-
-## El BOJ eleva los tipos de interés a un máximo de 31 años
+## Wall St Week: Los datos de inflación encabezan una semana acortada por festivos mientras los inversores esperan un rally de Santa
 
 
-**Probable** · Fuentes: Reuters, Financial Times, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFQwaFZrcVN3Yk0wTXpJRzZzMlNvdDFqRXUtMnhzMWx3Nzc5R0NsWnZDQVNGUk1feGc5Tl93NWs4SGV0bU5MUEJGbXNqc2lQUFhXOFYzdTUxXzlPVENWRTVOTkgzeTgwNWprMWducU1uVWk2NktIVVpTN2dKQUIxRGU4bWpFUktSM04wYWJoa08?oc=5)
+**Probable** · Fuentes: Reuters, Financial Times, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5)
 
-## El sentimiento del consumidor en EE. UU. sube a un máximo de 10 meses y supera las previsiones
-El sentimiento del consumidor aumentó de noviembre a diciembre, marcando el segundo incremento mensual consecutivo, según mostraron el viernes los datos de la University of Michigan. El sentimiento del consumidor subió de 51.5 el mes…
+## Trump renueva su deseo de despedir a Lisa Cook de la Fed con un informe próximo a publicarse
+A principios de esta semana, un panel de la Casa Blanca se reunió para determinar si Cook debería permanecer en la junta del banco central.
 
-**En desarrollo** · Fuentes: Bloomberg, The Hill · [Leer la fuente](https://thehill.com/business/6290752-university-michigan-consumer-sentiment-rises/)
+**En desarrollo** · Fuentes: Bloomberg, The Washington Post · [Leer la fuente](https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/)
+
+## Las acciones estadounidenses suben hasta el final de su mejor racha de 3 días desde hace dos abriles
+
+
+**Probable** · Fuentes: Associated Press, Reuters, CNN · [Leer la fuente](https://www.cnn.com/cnn-underscored/money/high-yield-savings-accounts?iid=CNNUnderscoredHPcontainer)
+
+## EE. UU. acuerda extender los reembolsos de aranceles de Trump para importadores más pequeños
+
+
+**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.

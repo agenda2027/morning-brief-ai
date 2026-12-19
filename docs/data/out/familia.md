@@ -1,35 +1,35 @@
 # Salud y seguridad de la familia
-*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 18 DICIEMBRE 2026
+*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 19 DICIEMBRE 2026
 
-## Un sismo de magnitud 7.2 sacude el este de Hokkaido, dice la agencia meteorológica de Japón
-El USGS registró un terremoto de magnitud 7.1 al este de Hokkaido, Japón. Se asoció una alerta de tsunami con este evento.
+## Fotos del funeral en Brooklyn del chef chino Liang Jiecai
+"Estamos aquí, no por odio sino por amor", dijo su primo a la multitud, que incluía inmigrantes y personas que nunca habían conocido a "Jacky".
 
-**Confirmado** · Fuentes: USGS (earthquakes), Associated Press, Reuters · [Leer la fuente](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727)
+**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss)
 
-## Las travesuras navideñas de Blackstone ocultan una apuesta seria en los deportes
-La batería de iones de litio de los bancos de energía puede sobrecalentarse e incendiarse, lo que representa un riesgo de lesiones graves o muerte por peligro de incendio o quemaduras.
+## Japón advierte sobre un posible gran terremoto tras un sismo de magnitud 7.4 frente a Hokkaido
+Un potente sismo en alta mar con una magnitud de 7.2 ha golpeado cerca de la isla septentrional de Hokkaido en Japón
 
-**Confirmado** · Fuentes: U.S. Consumer Product Safety Commission, Bloomberg · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards)
+**En desarrollo** · Fuentes: Associated Press, ABC News · [Leer la fuente](https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695)
 
 ## There For You retira del mercado pancartas de fiesta luminosas debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan la norma obligatoria para productos de consumo con baterías de tipo moneda
 Las pancartas violan la norma de seguridad obligatoria para productos de consumo con baterías de botón y de tipo moneda porque los niños pueden acceder fácilmente a las baterías de litio de tipo moneda de las tiras de luces LED, lo que…
 
 **Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries)
 
-## Vanderhall amplía el retiro del mercado de los vehículos recreativos todoterreno (ROV) eléctricos Brawley GTS debido al riesgo de lesiones graves o muerte por peligro de lesiones y choques
-El eje de dirección de los vehículos retirados puede aflojarse o desconectarse, lo que provoca la pérdida del control de la dirección y supone un riesgo de lesiones graves o muerte por peligro de lesiones o choques.
+## Soldado estadounidense condenado por fraude electrónico en un caso relacionado con apuestas en Polymarket sobre la destitución de Maduro en Venezuela
+Gannon Ken Van Dyke fue absuelto de otros cuatro cargos, incluido el uso ilegal de información confidencial para apostar por la captura del líder venezolano.
 
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Vanderhall-Expands-Recall-of-Brawley-GTS-Electric-Recreational-Off-road-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Injury-and-Crash-Hazard)
+**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss)
 
-## D.C. presenta una demanda para bloquear las aprobaciones de último minuto de los proyectos de Trump
-En una demanda presentada el jueves, la ciudad intentó impedir que una junta de planificación federal apresurara las votaciones para autorizar tres proyectos.
+## BAYUE-AC retira persianas enrollables debido al riesgo de lesiones graves o muerte por estrangulamiento y peligros de enredo; violan las regulaciones federales para cubiertas de ventanas
+Las persianas retiradas tienen cordones operativos largos y cordones internos accesibles que representan un riesgo de lesiones graves o muerte para los niños debido a peligros de estrangulamiento y enredo, lo cual constituye un riesgo…
 
-**Probable** · Fuentes: The New York Times, The Washington Post, CBS News · [Leer la fuente](https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html)
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/BAYUE-AC-Recalls-Roll-up-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings)
 
-## La temporada de huracanes del Atlántico va desde el 1 de junio hasta el 30 de noviembre.
+## CompoCloset retira del mercado inodoros Dry Flush y kits adaptadores debido al riesgo de lesiones graves o muerte por peligro de incendio
+Las baterías de iones de litio en los inodoros con sellado S1 Dry Flush y los kits adaptadores S1 retirados del mercado no impiden la carga por debajo de cero grados Celsius (32 grados Fahrenheit), lo que puede causar daños a la batería,…
 
-
-**Probable** · Fuentes: NOAA National Hurricane Center · [Leer la fuente](https://www.nhc.noaa.gov/)
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
