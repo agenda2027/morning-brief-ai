@@ -1,25 +1,25 @@
 # Salud y seguridad de la familia
-*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 19 DICIEMBRE 2026
+*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 20 DICIEMBRE 2026
 
-## Fotos del funeral en Brooklyn del chef chino Liang Jiecai
-"Estamos aquí, no por odio sino por amor", dijo su primo a la multitud, que incluía inmigrantes y personas que nunca habían conocido a "Jacky".
+## Ataques israelíes matan a 8 en Gaza mientras el ejército refuerza tropas en Cisjordania, y otras noticias de Oriente Medio
+El USGS registró un terremoto de magnitud 5.8, a 34 km al ESE de Erciş, Turquía.
 
-**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss)
+**Confirmado** · Fuentes: USGS (earthquakes), Associated Press · [Leer la fuente](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn)
 
-## Japón advierte sobre un posible gran terremoto tras un sismo de magnitud 7.4 frente a Hokkaido
-Un potente sismo en alta mar con una magnitud de 7.2 ha golpeado cerca de la isla septentrional de Hokkaido en Japón
+## El ejército de EE. UU. mata a 4 en un ataque contra un presunto barco de drogas en el Caribe, mientras que 3 sobreviven en el Pacífico oriental
+Los dos ataques son los más recientes en la campaña mortal de la administración Trump contra presuntos narcotraficantes. El ejército de EE. UU. dice que mató a cuatro personas en un ataque letal contra un pequeño barco en el Mar Caribe el…
 
-**En desarrollo** · Fuentes: Associated Press, ABC News · [Leer la fuente](https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695)
+**Confirmado** · Fuentes: Associated Press, Reuters, Bloomberg · [Leer la fuente](https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors)
 
 ## There For You retira del mercado pancartas de fiesta luminosas debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan la norma obligatoria para productos de consumo con baterías de tipo moneda
 Las pancartas violan la norma de seguridad obligatoria para productos de consumo con baterías de botón y de tipo moneda porque los niños pueden acceder fácilmente a las baterías de litio de tipo moneda de las tiras de luces LED, lo que…
 
 **Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries)
 
-## Soldado estadounidense condenado por fraude electrónico en un caso relacionado con apuestas en Polymarket sobre la destitución de Maduro en Venezuela
-Gannon Ken Van Dyke fue absuelto de otros cuatro cargos, incluido el uso ilegal de información confidencial para apostar por la captura del líder venezolano.
+## Ecuador busca a los desaparecidos después de que las fuertes lluvias potenciadas por El Niño desataran inundaciones mortales
+La ciudad costera de San Vicente y otras regiones fueron golpeadas por aguaceros continuos e inundaciones repentinas que han destruido comunidades. Los rescatistas buscan sobrevivientes en San Vicente, una ciudad costera azotada por…
 
-**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss)
+**Probable** · Fuentes: Associated Press, The Guardian, ABC News · [Leer la fuente](https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino)
 
 ## BAYUE-AC retira persianas enrollables debido al riesgo de lesiones graves o muerte por estrangulamiento y peligros de enredo; violan las regulaciones federales para cubiertas de ventanas
 Las persianas retiradas tienen cordones operativos largos y cordones internos accesibles que representan un riesgo de lesiones graves o muerte para los niños debido a peligros de estrangulamiento y enredo, lo cual constituye un riesgo…
