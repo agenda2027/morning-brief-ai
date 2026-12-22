@@ -1,25 +1,35 @@
 # Dinero y economía personal
-*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 20 DICIEMBRE 2026
+*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 22 DICIEMBRE 2026
 
-## El Senado confirma a más de 100 nominados de Trump en uno de los actos finales de la mayoría republicana
-El Senado, en una inusual sesión de sábado por la noche, votó para confirmar a Brian Meyers como juez de distrito de los EE. UU. para el Distrito Este de Carolina del Norte, marcando el 64.º juez de tribunal de distrito designado por…
+## El Congreso se mueve para prohibir las apuestas en mercados de predicción sobre muertes, asesinatos y guerras
+Las plataformas de predicción enfrentan un creciente escrutinio después de que usuarios parecieran sacar provecho de apuestas controvertidas.
 
-**Probable** · Fuentes: Associated Press, Reuters, The Hill · [Leer la fuente](https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/)
+**Confirmado** · Fuentes: Associated Press, BBC News, The Washington Post · [Leer la fuente](https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss)
 
-## Trump says report on election fraud, foreign interference submitted on time
-President Trump on Sunday said his administration has submitted a report on alleged election fraud and foreign election interference, without giving further details about either. “We have submitted a Report on Election Fraud and Foreign…
+## Merger of two banks creates largest Black-owned bank in the U.S.
+A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.
 
-**En desarrollo** · Fuentes: Reuters, The Hill · [Leer la fuente](https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/)
+**Confirmado** · Fuentes: Federal Reserve, NPR · [Leer la fuente](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)
 
-## Pretorius de Sudáfrica descartado de la serie contra Inglaterra por una fractura de pulgar
-La lucha de un hombre nacido en Nigeria por permanecer en Sudáfrica arroja luz sobre lo que algunos llaman un sistema arcano e ineficiente que está alimentando una reacción violenta contra la inmigración.
+## Gold extends losses as dollar firms ahead of US inflation data
+Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.
 
-**Probable** · Fuentes: Reuters, The New York Times, The Guardian · [Leer la fuente](https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html)
+**Probable** · Fuentes: Reuters, Bloomberg, CNBC · [Leer la fuente](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html)
 
-## Obligados a jubilarse anticipadamente y sufriendo un impacto en sus ahorros
-Algunas personas mayores de 55 años que pierden su empleo pueden tener dificultades para encontrar un nuevo puesto y, a veces, se ven obligadas a dejar de trabajar. Sus ahorros para la jubilación pueden sufrir un gran impacto.
+## La confianza del consumidor en EE. UU. cae este mes mientras persisten la ansiedad por la inflación y el mercado laboral
 
-**Probable** · Fuentes: The New York Times, CNBC · [Leer la fuente](https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html)
+
+**En desarrollo** · Fuentes: Associated Press, Reuters · [Leer la fuente](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHJiMmFjYnUzalZXbHR4U1ZsN0tDVUVOYVZkOUJLNXAxTURvdGZ1NzJraVdKbjRQNGJ6ZF9MbDdLQmZXNXFUMDZSZldnZEMyOVBJRjY2V1M2MkhDN3czbHc3TU5fQUU5UV82MUhTRWE3U21qclFzazd6NXZ6VFVzTFE5aXFsVy12cjdnN3llZFpWNEZpbmtqd0trOWVTQW5KSmVJbQ?oc=5)
+
+## India busca aumentar la propiedad extranjera en los bancos del sector público
+
+
+**Confirmado** · Fuentes: European Central Bank, Financial Times, Bloomberg · [Leer la fuente](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html)
+
+## Saudi crude oil exports hit eight-month high in October, data shows
+
+
+**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.

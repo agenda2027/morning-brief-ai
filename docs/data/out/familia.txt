@@ -1,34 +1,34 @@
-Morning Brief · Salud y seguridad de la familia · 20 DICIEMBRE 2026
+Morning Brief · Salud y seguridad de la familia · 22 DICIEMBRE 2026
 
-1. Ataques israelíes matan a 8 en Gaza mientras el ejército refuerza tropas en Cisjordania, y otras noticias de Oriente Medio
-   El USGS registró un terremoto de magnitud 5.8, a 34 km al ESE de Erciş, Turquía.
-   [Confirmado] Fuentes: USGS (earthquakes), Associated Press
-   https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn
+1. EE. UU. prohíbe los coches chinos durante 15 años a pesar del cambio global hacia los vehículos eléctricos
+   El eje de dirección de los vehículos retirados puede aflojarse o desconectarse, lo que provoca la pérdida del control de la dirección y supone un riesgo de lesiones graves o muerte por peligro de lesiones o choque.
+   [Confirmado] Fuentes: U.S. Consumer Product Safety Commission, The Guardian
+   https://www.cpsc.gov/Recalls/2027/Vanderhall-Expands-Recall-of-Brawley-GTS-Electric-Recreational-Off-road-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Injury-and-Crash-Hazard
 
-2. El ejército de EE. UU. mata a 4 en un ataque contra un presunto barco de drogas en el Caribe, mientras que 3 sobreviven en el Pacífico oriental
-   Los dos ataques son los más recientes en la campaña mortal de la administración Trump contra presuntos narcotraficantes. El ejército de EE. UU. dice que mató a cuatro personas en un ataque letal contra un pequeño barco en el Mar Caribe el…
-   [Confirmado] Fuentes: Associated Press, Reuters, Bloomberg
-   https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors
-
-3. There For You retira del mercado pancartas de fiesta luminosas debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan la norma obligatoria para productos de consumo con baterías de tipo moneda
-   Las pancartas violan la norma de seguridad obligatoria para productos de consumo con baterías de botón y de tipo moneda porque los niños pueden acceder fácilmente a las baterías de litio de tipo moneda de las tiras de luces LED, lo que…
+2. Harppa amplía la retirada de tronas convertibles debido al riesgo de lesiones graves o muerte por caídas y peligros de atrapamiento; incumplen la norma obligatoria para tronas
+   Las tronas suponen un riesgo de lesiones graves o muerte para los niños porque incumplen la norma obligatoria para tronas. Específicamente, las tronas se vendieron sin el sistema de sujeción adjunto requerido, lo que supone un riesgo…
    [Probable] Fuentes: U.S. Consumer Product Safety Commission
-   https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries
+   https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs
 
-4. Ecuador busca a los desaparecidos después de que las fuertes lluvias potenciadas por El Niño desataran inundaciones mortales
-   La ciudad costera de San Vicente y otras regiones fueron golpeadas por aguaceros continuos e inundaciones repentinas que han destruido comunidades. Los rescatistas buscan sobrevivientes en San Vicente, una ciudad costera azotada por…
-   [Probable] Fuentes: Associated Press, The Guardian, ABC News
-   https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino
-
-5. BAYUE-AC retira persianas enrollables debido al riesgo de lesiones graves o muerte por estrangulamiento y peligros de enredo; violan las regulaciones federales para cubiertas de ventanas
-   Las persianas retiradas tienen cordones operativos largos y cordones internos accesibles que representan un riesgo de lesiones graves o muerte para los niños debido a peligros de estrangulamiento y enredo, lo cual constituye un riesgo…
+3. LiCB amplía el retiro del mercado de pilas de botón y de moneda debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan el estatuto federal sobre envases a prueba de niños para pilas de botón y de moneda
+   Las pilas de botón y de moneda de litio no están en envases a prueba de niños y no llevan las etiquetas de advertencia requeridas bajo la Reese’s Law. Cuando se tragan pilas de botón o de moneda, las baterías ingeridas pueden causar…
    [Probable] Fuentes: U.S. Consumer Product Safety Commission
-   https://www.cpsc.gov/Recalls/2027/BAYUE-AC-Recalls-Roll-up-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings
+   https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries
 
-6. CompoCloset retira del mercado inodoros Dry Flush y kits adaptadores debido al riesgo de lesiones graves o muerte por peligro de incendio
-   Las baterías de iones de litio en los inodoros con sellado S1 Dry Flush y los kits adaptadores S1 retirados del mercado no impiden la carga por debajo de cero grados Celsius (32 grados Fahrenheit), lo que puede causar daños a la batería,…
+4. Lauren Boebert renuncia al Congreso antes de tiempo tras su derrota en las elecciones de mitad de mandato
+   La republicana de Colorado, una favorita del movimiento MAGA, deja su cargo aproximadamente dos semanas antes de que termine su mandato, tras perder ante un rival demócrata.
+   [Confirmado] Fuentes: The New York Times, The Guardian, NBC News
+   https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html
+
+5. CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire Hazard
+   The lithium-ion batteries in the recalled S1 Dry Flush Sealing Toilets and S1 Adapter Kits do not prevent charging below zero degrees Celsius (32 degrees Fahrenheit), which can cause battery damage, an internal short circuit and a thermal…
    [Probable] Fuentes: U.S. Consumer Product Safety Commission
    https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard
+
+6. Coleman retira hornillos de camping debido al riesgo de lesiones graves o muerte por peligro de incendio y quemaduras
+   El conjunto de la válvula dentro del depósito de combustible de los hornillos retirados puede fallar y permitir un exceso de combustible alrededor de los quemadores, lo que supone un riesgo de lesiones graves o muerte por peligro de…
+   [Probable] Fuentes: U.S. Consumer Product Safety Commission
+   https://www.cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards
 
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
 Edición completa: https://valentincatena0-droid.github.io/morning-brief-ai/#/niche/familia
