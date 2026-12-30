@@ -1,35 +1,35 @@
 # Salud y seguridad de la familia
-*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 29 DICIEMBRE 2026
+*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 30 DICIEMBRE 2026
 
-## Several dead as powerful storm hits East Coast with rain and snow
-At least three people were killed Monday in a powerful storm that barreled through the East Coast, knocking down trees and power lines. Meanwhile, the next potent storm system was forecast to arrive Tuesday in Northern California.
+## Measles surges toward 10,000 US cases
+More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.
 
-**Confirmado** · Fuentes: Associated Press, NPR, Bloomberg · [Leer la fuente](https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast)
+**Confirmado** · Fuentes: UN News, Associated Press · [Leer la fuente](https://news.un.org/feed/view/en/story/2026/12/1169090)
 
-## Un hombre muere tras un tiroteo en un templo sij de California. La policía dice que no hay pruebas de un crimen de odio por motivos religiosos
-El ataque en el lugar de culto en el norte de California, que también dejó cinco hombres heridos, no está siendo investigado como un crimen de odio, dijeron las autoridades.
+## Una tormenta masiva llega a California mientras el estado se prepara para inundaciones y condiciones de ventisca
+Partes del este de EE. UU. han experimentado cortes de energía, caída de árboles y problemas en las carreteras tras una nueva ronda de clima severo.
 
-**Confirmado** · Fuentes: Associated Press, Reuters, The New York Times · [Leer la fuente](https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html)
+**Confirmado** · Fuentes: Associated Press, BBC News, The Guardian · [Leer la fuente](https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss)
 
-## There For You retira del mercado pancartas de fiesta luminosas debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan la norma obligatoria para productos de consumo con baterías de tipo moneda
-Las pancartas violan la norma de seguridad obligatoria para productos de consumo con baterías de botón y de tipo moneda porque los niños pueden acceder fácilmente a las baterías de litio de tipo moneda de las tiras de luces LED, lo que…
+## EAU ordena el juicio del copiloto de flydubai por un plan de accidente suicida en Israel
+Los cinco miembros de la tripulación están muertos; los investigadores están tratando de determinar la causa del accidente.
 
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries)
+**Confirmado** · Fuentes: Reuters, BBC News, Financial Times · [Leer la fuente](https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss)
+
+## Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs
+The high chairs pose a risk of serious injury or death to children because they violate the mandatory standard for high chairs . Specifically, the high chairs were sold without the required attached restraint system, posing a serious risk…
+
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs)
+
+## LiCB amplía el retiro del mercado de pilas de botón y de moneda debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan el estatuto federal sobre envases a prueba de niños para pilas de botón y de moneda
+Las pilas de botón y de moneda de litio no vienen en envases a prueba de niños y no llevan las etiquetas de advertencia requeridas bajo la Reese’s Law. Cuando se tragan pilas de botón o de moneda, las baterías ingeridas pueden causar…
+
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries)
 
 ## Vanderhall amplía el retiro del mercado de los vehículos recreativos todoterreno (ROV) eléctricos Brawley GTS debido al riesgo de lesiones graves o muerte por peligro de lesiones y choques
-El eje de dirección de los vehículos retirados puede aflojarse o desconectarse, lo que provoca la pérdida del control de la dirección y representa un riesgo de lesiones graves o muerte por peligro de lesiones o choques.
+El eje de dirección de los vehículos retirados puede aflojarse o desconectarse, lo que provoca la pérdida del control de la dirección y supone un riesgo de lesiones graves o muerte por peligro de lesiones o choques.
 
 **Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Vanderhall-Expands-Recall-of-Brawley-GTS-Electric-Recreational-Off-road-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Injury-and-Crash-Hazard)
-
-## Incendios asfixiantes, calor mortal e inundaciones devastadoras: 2026 en clima extremo
-Personas de todo el mundo han lidiado con eventos climáticos sin precedentes y sus efectos fatales causados por la catástrofe climática. Después del verano más caluroso del mundo desde que comenzaron los registros en 1850, el número de…
-
-**Probable** · Fuentes: The Guardian, NBC News, Al Jazeera · [Leer la fuente](https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026)
-
-## BAYUE-AC retira persianas enrollables debido al riesgo de lesiones graves o muerte por estrangulamiento y peligros de enredo; violan las regulaciones federales para cubiertas de ventanas
-Las persianas retiradas tienen cordones operativos largos y cordones internos accesibles que representan un riesgo de lesiones graves o muerte para los niños por estrangulamiento y peligros de enredo, lo cual constituye un riesgo…
-
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/BAYUE-AC-Recalls-Roll-up-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
