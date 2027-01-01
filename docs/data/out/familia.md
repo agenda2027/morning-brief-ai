@@ -1,35 +1,35 @@
 # Salud y seguridad de la familia
-*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 30 DICIEMBRE 2026
+*Retiros de productos, alertas de salud, seguridad alimentaria y desastres* — 1 ENERO 2027
 
-## Measles surges toward 10,000 US cases
-More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.
+## Los dolientes se reúnen en una estación de esquí alpina suiza para conmemorar el aniversario del mortal incendio en un club nocturno
+Supervivientes y familias desconsoladas se reúnen en Crans-Montana, un año después de un incendio que mató a 41 personas durante las celebraciones de año nuevo.
 
-**Confirmado** · Fuentes: UN News, Associated Press · [Leer la fuente](https://news.un.org/feed/view/en/story/2026/12/1169090)
+**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss)
 
-## Una tormenta masiva llega a California mientras el estado se prepara para inundaciones y condiciones de ventisca
-Partes del este de EE. UU. han experimentado cortes de energía, caída de árboles y problemas en las carreteras tras una nueva ronda de clima severo.
+## Inundaciones repentinas golpean la isla de Sulawesi en Indonesia, dejando al menos 4 personas muertas y 13 desaparecidas
+Funcionarios de desastres dicen que las inundaciones repentinas provocadas por fuertes lluvias han matado al menos a cuatro personas y han dejado a otras 13 desaparecidas en la isla de Sulawesi en Indonesia
 
-**Confirmado** · Fuentes: Associated Press, BBC News, The Guardian · [Leer la fuente](https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss)
+**Probable** · Fuentes: Associated Press, Reuters, ABC News · [Leer la fuente](https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098)
 
-## EAU ordena el juicio del copiloto de flydubai por un plan de accidente suicida en Israel
-Los cinco miembros de la tripulación están muertos; los investigadores están tratando de determinar la causa del accidente.
+## There For You retira del mercado pancartas de fiesta luminosas debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan la norma obligatoria para productos de consumo con baterías de botón
+Las pancartas violan la norma de seguridad obligatoria para productos de consumo con baterías de botón y de moneda porque los niños pueden acceder fácilmente a las baterías de litio de las tiras de luces LED, lo que supone un riesgo de…
 
-**Confirmado** · Fuentes: Reuters, BBC News, Financial Times · [Leer la fuente](https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss)
-
-## Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs
-The high chairs pose a risk of serious injury or death to children because they violate the mandatory standard for high chairs . Specifically, the high chairs were sold without the required attached restraint system, posing a serious risk…
-
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs)
-
-## LiCB amplía el retiro del mercado de pilas de botón y de moneda debido al riesgo de lesiones graves o muerte por ingestión de baterías; violan el estatuto federal sobre envases a prueba de niños para pilas de botón y de moneda
-Las pilas de botón y de moneda de litio no vienen en envases a prueba de niños y no llevan las etiquetas de advertencia requeridas bajo la Reese’s Law. Cuando se tragan pilas de botón o de moneda, las baterías ingeridas pueden causar…
-
-**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries)
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries)
 
 ## Vanderhall amplía el retiro del mercado de los vehículos recreativos todoterreno (ROV) eléctricos Brawley GTS debido al riesgo de lesiones graves o muerte por peligro de lesiones y choques
-El eje de dirección de los vehículos retirados puede aflojarse o desconectarse, lo que provoca la pérdida del control de la dirección y supone un riesgo de lesiones graves o muerte por peligro de lesiones o choques.
+El eje de dirección de los vehículos retirados puede aflojarse o desconectarse, lo que provoca la pérdida del control de la dirección y representa un riesgo de lesiones graves o muerte por peligro de lesiones o choques.
 
 **Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Vanderhall-Expands-Recall-of-Brawley-GTS-Electric-Recreational-Off-road-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Injury-and-Crash-Hazard)
+
+## Las familias de las 67 personas que murieron en la colisión en el aire de 2025 se convierten en cabilderos del proyecto de ley que firmó Trump
+La Ley Rotor establece una oficina para coordinar a la FAA y al departamento de defensa, y requiere el uso de sistemas de localización de aeronaves. Donald Trump ha firmado una legislación de seguridad aérea que aborda las preocupaciones…
+
+**Confirmado** · Fuentes: Associated Press, Reuters, The Guardian · [Leer la fuente](https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation)
+
+## Magnicore Laboratories retira del mercado la joyería magnética Magnecron Fidget debido al riesgo de lesiones graves o muerte por ingestión de imanes; viola la norma obligatoria para imanes
+La joyería retirada del mercado viola la norma obligatoria para imanes porque los imanes de alta potencia pueden romperse, aflojarse y desprenderse, lo que representa un peligro de ingestión. Cuando se tragan imanes de alta potencia, los…
+
+**Probable** · Fuentes: U.S. Consumer Product Safety Commission · [Leer la fuente](https://www.cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.

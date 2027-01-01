@@ -1,35 +1,35 @@
 # Dinero y economía personal
-*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 30 DICIEMBRE 2026
+*Tasas, inflación, empleo, crédito, impuestos y fraudes que afectan tu bolsillo* — 1 ENERO 2027
 
-## La policía de Nigeria lanza una búsqueda de la estrella de Afrobeats después de que 3 personas murieran en disturbios durante un concierto
-Un eslogan destinado a advertir sobre un posible fraude electoral podría interpretarse en cambio como una amenaza.
+## Trump aumenta el arancel a los automóviles de Canadá al 35% desde el 25% en su última medida proteccionista
+Los expertos dicen que los gravámenes podrían alterar el sector automotriz de América del Norte, el segundo más grande del mundo detrás de China.
 
-**Probable** · Fuentes: Associated Press, BBC News, ABC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss)
+**Confirmado** · Fuentes: Associated Press, Reuters, BBC News · [Leer la fuente](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)
 
-## La inflación española se ralentiza a un mínimo de nueve meses en el cierre de 2026
-Los datos económicos de 2026 muestran por qué la economía estadounidense se ha sentido inestable para muchos durante un año de montaña rusa. Fue un año de montaña rusa para la economía de EE. UU.: guerra en Oriente Medio, precios récord…
+## La tasa hipotecaria promedio a 30 años en EE. UU. sube al 7.25%, la más alta en seis semanas
+El índice bursátil de empresas de primera línea del Reino Unido extiende su racha ganadora a un récord de seis años consecutivos. El FTSE 100 ha igualado su racha más larga de ganancias anuales, subiendo más del 10% en 2026 a pesar de la…
 
-**En desarrollo** · Fuentes: Bloomberg, The Guardian · [Leer la fuente](https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026)
+**Probable** · Fuentes: Associated Press, Bloomberg, The Guardian · [Leer la fuente](https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates)
 
-## El pago a Denise Coates aumenta a £275mn incluso cuando el crecimiento de Bet365 se estanca
-Gran Bretaña ha sido más resistente de lo esperado a pesar de la guerra con Irán, pero se prevé que el crecimiento se desacelere Larry Elliott: 2027 parece una elección directa entre auge y caída La economía de Gran Bretaña desafió las…
+## El mercado petrolero se prepara para un superávit mientras el año termina con un nuevo riesgo por parte de Irán
+Al terminar el año, el presidente Trump está centrado en múltiples desafíos de política exterior. La guerra en Ucrania continúa, Irán advierte que está listo para nuevos ataques y Cuba realizó una notable demostración de presencia militar.
 
-**En desarrollo** · Fuentes: Financial Times, The Guardian · [Leer la fuente](https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war)
+**Probable** · Fuentes: Bloomberg, The Guardian, CBS News · [Leer la fuente](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran)
 
-## Un juez establece los próximos pasos en el intento de Elizabeth Holmes de anular su sentencia
-En una breve audiencia en un tribunal federal en San Jose, Calif., los abogados de la Sra. Holmes argumentaron que los fiscales ocultaron pruebas clave en el juicio por fraude de la fundadora de Theranos.
+## Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026
+Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other…
 
-**Probable** · Fuentes: The New York Times, CBS News, The Hill · [Leer la fuente](https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html)
+**Probable** · Fuentes: Associated Press, Reuters, Bloomberg · [Leer la fuente](https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics)
 
-## Los expertos en puntos de tarjetas de crédito se apresuran a reclamar beneficios antes de fin de año
-¿No está seguro de si la condonación de deudas de tarjetas de crédito es inteligente ahora? Aquí hay tres tipos de prestatarios que pueden beneficiarse.
+## Año nuevo, leyes nuevas: el 1 de enero trae costos de medicamentos más bajos, salario mínimo más alto y regulaciones de IA
+Los beneficiarios de Medicaid enfrentan nuevos requisitos laborales y los inmigrantes documentados reciben menos dinero de la Affordable Care Act.
 
-**Probable** · Fuentes: Bloomberg, CBS News, CNN · [Leer la fuente](https://www.cbsnews.com/news/who-could-benefit-from-credit-card-debt-forgiveness-now/)
+**Probable** · Fuentes: The Washington Post, CBS News, Al Jazeera · [Leer la fuente](https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/)
 
-## Singapore banks pledge compensation for losses from cyberattacks
+## US auto suppliers seek a future beyond the car industry as Trump tariffs bite
+Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.
 
-
-**En desarrollo** · Fuentes: Reuters, Bloomberg · [Leer la fuente](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYklwaWxHUVphY3k2MWZqMFRQekRVQ2dUSmlKUG40Z3UzT0xERGc5bW44R1hJZ05LQ0dIdEdqSUNUNnBlYkFpaEx6aGhHNDlPVl9ZNW1FZmNCOHF5THM4bnFpcTQ3ejJHejNlTWdRMXhNbWNqUkY5c2lNZ25IczQyX2hXMzRTejRNSExEWEU0bzRSN0NyNzNmbUNPRG41aUp2U1ZWU3dpdXpTNU5XdU5HWQ?oc=5)
+**Probable** · Fuentes: Financial Times, The New York Times · [Leer la fuente](https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html)
 
 ---
 Información, no asesoría financiera, médica ni legal. Verifica siempre en la fuente original.
